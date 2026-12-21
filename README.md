@@ -1,4 +1,4 @@
-# THREADBOUND: complete Unity project (Unity 6)
+# silkthread: complete Unity project (Unity 6)
 
 An original 2D action platformer in the style of Silksong, with 4 levels and a boss.
 This is a **complete Unity project**: open it in Unity Hub and press Play. There's nothing to import or set up.
